@@ -9,6 +9,7 @@ SOPA es una distribución GNU/Linux basada en Debian, con entorno de escritorio 
 - Entorno gráfico: GNOME.
 - Idioma principal: Español.
 - Localización: Argentina.
+- Estado del proyecto: En desarrollo.
 
 # Objetivos
 
