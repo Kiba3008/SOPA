@@ -1,0 +1,10 @@
+sudo
+curl
+wget
+git
+nano
+vim
+htop
+pciutils
+usbutils
+network-manager
