@@ -69,3 +69,16 @@ La iconografía de SOPA utilizará un estilo geométrico inspirado en circuitos 
 - Bordes verde oscuro (modo claro), verde terminal (modo oscuro).
 - Identificador central "{01}" en verde oscuro (modo claro), terminal (oscuro).
 - Geometría angular y cortes rectos.
+
+## Tipografía
+
+SOPA empleará las familias tipográficas IBM Plex.
+
+**IBM Plex Sans:** Destinada a la interfaz gráfica (ventanas, menús, botones, encabezados, textos generales).
+**IBM Plex Mono:** Destinada a elementos técnicos (terminal, código fuente, identificadores, info. técnica).
+
+## Peso tipográfico
+
+- Regular (400): Textos generales.
+- Medio (500): Botones y subtítulos.
+- Semibold (600): Títulos y encabezados.
