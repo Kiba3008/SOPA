@@ -9,15 +9,15 @@
 **Arquitectura:** AMD64.
 **Entorno de escritorio:** GNOME.
 **Estado:** En desarrollo.
-**Versionado:** Major.Minor.Patch
+**Versionado:** MAJOR.MINOR.PATCH
 **Significado:**
-- _Major:_ Cambios en incompatibilidades o nuevas etapas del sistema.
-- _Minor:_ Funcionalidades nuevas.
-- _Patch:_ Correciones o mejoras pequeñas.
+- _MAJOR:_ Cambios en incompatibilidades o nuevas etapas del sistema.
+- _MINOR:_ Funcionalidades nuevas.
+- _PATCH:_ Correcciones o mejoras pequeñas.
 
 ## 2. Objetivo del proyecto
 
-SOPA es diseñada para ofrecer un S.O. de propórito general, personalizable, accesible y con una identidad visual propia.
+SOPA es diseñada para ofrecer un S.O. de propósito general, personalizable, accesible y con una identidad visual propia.
 
 El proyecto busca integrar herramientas existentes, personalizaciones del entorno de escritorio y apps desarrolladas específicamente para SOPA.
 
@@ -51,7 +51,7 @@ Gestión de usuarios, actualizaciones, energía, conectividad, seguridad y mante
 
 ### 4.5. Instalación y recuperación
 
-Instalador con opsiones guiadas y avanzadas, junto con herramientas de recuperación y respaldo
+Instalador con opciones guiadas y avanzadas, junto con herramientas de recuperación y respaldo
 
 ## 5. Estado de desarrollo
 
@@ -67,7 +67,7 @@ Cada componente deberá pasar por las siguientes etapas.
 ## 6. Conectividad y compatibilidad con el HW
 
 - Administración de redes mediante NetworkManager.
-- Compatibilidad con conexiones WI-Fi y Ethernet.
+- Compatibilidad con conexiones Wi-Fi y Ethernet.
 - Bluetooth disponible, con activación manual.
 - Compatibilidad amplia con firmware, incluyendo firmware no libre cuando sea necesario. 
 - Soporte para periféricos: impresoras, dispositivos USB, audio y cámaras.
@@ -91,22 +91,22 @@ Cada componente deberá pasar por las siguientes etapas.
 - Comprobación diaria de actualizaciones disponibles.
 - Instalación bajo decisión del usuario.
 - Notificaciones prioritarias para actualizaciones de seguridad.
-- Reinicio dle sistema bajo control del usuario.
+- Reinicio del sistema bajo control del usuario.
 - Actualizaciones continuas dentro de la versión instalada.
-- Nuevas versiones con frecuencia de publicación ideterminada.
+- Nuevas versiones con frecuencia de publicación indeterminada.
 - Versionado semántico `MAJOR.MINOR.PATCH`.
-- Correciones y mejoras dentro de la versión instalada.
+- Correcciones y mejoras dentro de la versión instalada.
 - Pruebas de estabilidad antes de cada publicación.
 - Documentación de cambios entre versiones.
 
 ## 9. Cuentas de usuario
 
 - Compatibilidad con cuentas de administrador y estándar.
-- Creadión de usuarios mediante contraseña.
+- Creación de usuarios mediante contraseña.
 - Cambio de contraseña.
 - Personalización de imagen de perfil.
 - Bloqueo y cierre de sesión.
-- Configuración idependiente para cada usuario.
+- Configuración independiente para cada usuario.
 - Acceso administrativo mediante `sudo`.
 
 ## 10. Administración de energía
@@ -130,10 +130,10 @@ Cada componente deberá pasar por las siguientes etapas.
 - Administración automática del espacio de intercambio (Swap).
 - Configuración flexible por particiones.
 
-## 12. Recuperción y respaldos
+## 12. Recuperación y respaldos
 
 - Sistema de recuperación integrado.
-- Compatibilidad con instantaneas (snapshots).
+- Compatibilidad con instantáneas (snapshots).
 - Herramientas de recuperación externas mediante medios de arranque.
 - App propia de SOPA para realizar respaldos.
 - Compatibilidad con herramientas externas de respaldo y recuperación.
@@ -143,13 +143,13 @@ Cada componente deberá pasar por las siguientes etapas.
 - Servidor de audio de PipeWire.
 - Compatibilidad con apps PulseAudio mediante PipeWire.
 - Selección automática de dispositivos de audio.
-- Posibilidad de selccionar manualmente los dispositivos.
+- Posibilidad de seleccionar manualmente los dispositivos.
 - Compatibilidad amplia con códec multimedia.
 - Integración con dispositivos de audio y multimedia.
 
 ## 14. Accesibilidad
 
-- Configuración de accesbilidad personalizada.
+- Configuración de accesibilidad personalizada.
 - Ampliación del tamaño del texto.
 - Escalado de la interfaz.
 - Modo de alto contraste.
@@ -157,7 +157,7 @@ Cada componente deberá pasar por las siguientes etapas.
 - Navegación mediante teclado.
 - Lector de pantalla.
 - Posibilidad de reducir/desactivar las animaciones.
-- Escalado automático según resolución, densidad de píxeles y capacidaes del monitor.
+- Escalado automático según resolución, densidad de píxeles y capacidades del monitor.
 
 ## 15. Aplicaciones propias de SOPA
 
@@ -165,4 +165,4 @@ Cada componente deberá pasar por las siguientes etapas.
 - *InfOPA.* consulta de información completa del HW y SW.
 - *Maintenance:* herramientas guiadas para el mantenimiento del sistema.
 - Autorización del usuario antes de ejecutar operaciones administrativas.
-- Interfaces integadas con la identidad visual SOPA.
+- Interfaces integradas con la identidad visual SOPA.
