@@ -9,7 +9,7 @@
 **Arquitectura:** AMD64.
 **Entorno de escritorio:** GNOME.
 **Estado:** En desarrollo.
-**Versionado:** MAJOR.MINOR.PATCH
+**Versionado:** MAJOR.MINOR.PATCH.
 **Significado:**
 - _MAJOR:_ Cambios importantes que pueden introducir incompatibilidades o nuevas etapas del sistema.
 - _MINOR:_ Incorporación de funcionalidades nuevas compatibles.
@@ -51,14 +51,13 @@ Gestión de usuarios, actualizaciones, energía, conectividad, seguridad y mante
 
 ### 4.5. Instalación y recuperación
 
-Instalador con opciones guiadas y avanzadas, junto con herramientas de recuperación y respaldo
+Instalador con opciones guiadas y avanzadas, junto con herramientas de recuperación y respaldo.
 
 ## 5. Estado de desarrollo
 
 Las características descritas en este documento representan los objetivos y decisiones de diseño del proyecto. Su inclusión no implica que ya estén implementadas.
 
-Cada componente deberá pasar por las siguientes etapas.
-
+Cada componente deberá pasar por las siguientes etapas:
 1. Diseño.
 2. Implementación.
 3. Pruebas.
@@ -164,7 +163,7 @@ Cada componente deberá pasar por las siguientes etapas.
 ## 15. Aplicaciones propias de SOPA
 
 - *SOPA Monitor:* supervisión detallada del HW y los recursos del sistema.
-- *InfOPA.* consulta de información completa del HW y SW.
-- *SOPA mantenimiento:* herramientas guiadas para el mantenimiento del sistema.
+- *InfOPA (Información completa del HW y SW de SOPA):* consulta de información completa del HW y SW.
+- *SOPA Mantenimiento:* herramientas guiadas para el mantenimiento del sistema.
 - Autorización del usuario antes de ejecutar operaciones administrativas.
 - Interfaces integradas con la identidad visual SOPA.
