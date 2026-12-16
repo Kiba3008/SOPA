@@ -11,13 +11,13 @@
 **Estado:** En desarrollo.
 **Versionado:** MAJOR.MINOR.PATCH
 **Significado:**
-- _MAJOR:_ Cambios en incompatibilidades o nuevas etapas del sistema.
-- _MINOR:_ Funcionalidades nuevas.
-- _PATCH:_ Correcciones o mejoras pequeñas.
+- _MAJOR:_ Cambios importantes que pueden introducir incompatibilidades o nuevas etapas del sistema.
+- _MINOR:_ Incorporación de funcionalidades nuevas compatibles.
+- _PATCH:_ Correcciones y mejoras sin incorporación de nuevas funcionalidades.
 
 ## 2. Objetivo del proyecto
 
-SOPA es diseñada para ofrecer un S.O. de propósito general, personalizable, accesible y con una identidad visual propia.
+SOPA está diseñada para ofrecer un S.O. de propósito general, personalizable, accesible y con una identidad visual propia.
 
 El proyecto busca integrar herramientas existentes, personalizaciones del entorno de escritorio y apps desarrolladas específicamente para SOPA.
 
@@ -78,9 +78,9 @@ Cada componente deberá pasar por las siguientes etapas.
 - Sin telemetría de SOPA.
 - Firewall habilitado por defecto.
 - Bloqueo automático de pantalla tras 15 minutos de inactividad.
-- Autenticación obligatoria para operaciones de administrador.
-- Inicio de sesión directo como root deshabilitado.
+- Autenticación obligatoria para todas las operaciones de administrador.
 - Administración mediante `sudo`.
+- Inicio de sesión directo como root deshabilitado.
 - Permisos tradicionales de Linux y controles adicionales cuando sean compatibles.
 - Panel de privacidad personalizable.
 
@@ -98,11 +98,13 @@ Cada componente deberá pasar por las siguientes etapas.
 - Correcciones y mejoras dentro de la versión instalada.
 - Pruebas de estabilidad antes de cada publicación.
 - Documentación de cambios entre versiones.
+- Las actualizaciones de paquetes serán dentro de la versión instalada.
+- Las nuevas versiones de SOPA serán lanzamientos independientes.
 
 ## 9. Cuentas de usuario
 
 - Compatibilidad con cuentas de administrador y estándar.
-- Creación de usuarios mediante contraseña.
+- Creación de usuarios mediante contraseña (durante y posterior a la instalación).
 - Cambio de contraseña.
 - Personalización de imagen de perfil.
 - Bloqueo y cierre de sesión.
@@ -163,6 +165,6 @@ Cada componente deberá pasar por las siguientes etapas.
 
 - *SOPA Monitor:* supervisión detallada del HW y los recursos del sistema.
 - *InfOPA.* consulta de información completa del HW y SW.
-- *Maintenance:* herramientas guiadas para el mantenimiento del sistema.
+- *SOPA mantenimiento:* herramientas guiadas para el mantenimiento del sistema.
 - Autorización del usuario antes de ejecutar operaciones administrativas.
 - Interfaces integradas con la identidad visual SOPA.
